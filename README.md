@@ -1,1 +1,1 @@
-# KidGuard
+# Kid Guard
